@@ -11,6 +11,34 @@
 * 精选推送, 在每天生成的issue中, 点击convert to issue生成新的issue并推送到钉钉群
 * 精选文章的评论区推送, 当有人评论了改文章, 自动推送到钉钉
 
+## Présentation en français
+
+picker collecte des articles de sécurité depuis des flux RSS et crée des issues GitHub. Il prend en charge OPML et peut transmettre des sélections vers DingTalk.
+
+### À quoi ça sert, et pourquoi ?
+
+Il centralise la veille d’une équipe, distingue le flux quotidien des articles sélectionnés et facilite le partage des liens importants.
+
+### Exemple
+
+Importer un fichier OPML de sources, consulter les issues quotidiennes, puis sélectionner un article et vérifier les paramètres avant d’activer les notifications DingTalk.
+
+Les flux peuvent être bruyants ou indisponibles ; vérifier les articles auprès des sources d’origine.
+
+## English overview
+
+picker collects security articles from RSS feeds and creates GitHub issues. It supports OPML and can send selected items to DingTalk.
+
+### What is it for, and why use it?
+
+It centralizes a team’s security news, separates the daily feed from selected articles and makes important links easier to share.
+
+### Example
+
+Import an OPML file, review the daily GitHub issues, then select an article and check the settings before enabling DingTalk notifications.
+
+Feeds can be noisy or unavailable; verify articles at their original sources.
+
 ## 使用
 ### 信息流
 每日会在issue中生成昨日信息流
